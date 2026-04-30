@@ -37,17 +37,6 @@ This repo is designed as a lightweight study companion: open the notes, review t
 - Developers who want a quick refresher on AWS generative AI architecture choices.
 - Study groups that want shareable notes without private course PDFs.
 
-## Local-Only Material
-
-Official or licensed PDF course material is intentionally ignored by git. Keep those files local and do not redistribute them from this repository.
-
-## How To Study With This Repo
-
-1. Read one note or diagram group at a time.
-2. Write down the service, the problem it solves, and the tradeoff it introduces.
-3. Convert each diagram into one exam-style question.
-4. Recheck missed topics by folder instead of rereading everything.
-
 ## Status
 
 This is an evolving student resource. More notes can be added over time for Bedrock, RAG, OpenSearch, storage, compute, safety, evaluation, and deployment patterns.
